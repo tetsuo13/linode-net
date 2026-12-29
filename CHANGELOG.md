@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased](https://github.com/tetsuo13/linode-net/compare/1.0.0...main)
+## [Unreleased](https://github.com/tetsuo13/linode-net/compare/1.1.0...main)
+
+## [1.1.0](https://github.com/tetsuo13/linode-net/compare/1.0.0...1.1.0) (2026-12-28)
 
 - Added support for .NET 11 ([#30](https://github.com/tetsuo13/linode-net/pull/30))
 - Added Maintenance Policies operation ([#9](https://github.com/tetsuo13/linode-net/pull/9))
